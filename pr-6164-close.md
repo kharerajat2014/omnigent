@@ -1,0 +1,1 @@
+Closing this as superseded by #2217, which added the same `OMNIGENT_MANAGED_HOST_ONLINE_TIMEOUT_S` override (bounded to 1–1800 seconds) while adding the Lambda MicroVMs provider. Because `MANAGED_LAUNCH_RENDEZVOUS_TIMEOUT_S` is still derived from it, the rendezvous wait grows with the override too, which covers the second problem this PR fixed. Nothing here is left to land.
